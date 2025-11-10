@@ -1,2 +1,2 @@
 # Precurso-Henry
-Este es un repositorio de prueba del modulo2 del precurso de Soy Henry
+Este es una prueba de como crear un repositorio en Github
